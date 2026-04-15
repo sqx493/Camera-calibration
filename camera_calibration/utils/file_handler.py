@@ -70,7 +70,7 @@ class FileHandler:
                         index = int(match.group(1))
                         image_files.append((file_path, index))
                     else:
-                        self._log(f"跳过不符合命名规则的文件: {filename}", 'debug')
+                        self._log(f"跳过不符合命名规则的文件: {filename}", 'info')
         
         # 按图片编号从小到大排序
         image_files.sort(key=lambda x: x[1])
