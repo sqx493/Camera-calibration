@@ -1,0 +1,16 @@
+{
+  "input_image_folder": "C:\\project\\input\\images",
+  "input_coord_file": "C:/project/input/points.txt",
+  "output_folder": "C:/project/output",
+  "chessboard_width": 8,
+  "chessboard_height": 11,
+  "square_size": 6.0,
+  "image_extensions": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".bmp",
+    ".tiff",
+    ".tif"
+  ]
+}

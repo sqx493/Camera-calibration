@@ -1,0 +1,58 @@
+2026-04-08 16:51:09 [INFO] 日志记录开始 - 日志文件: logs\calibration_20260408_165109.log
+2026-04-08 16:51:10 [INFO] 
+2026-04-08 16:51:10 [INFO] ==================================================
+2026-04-08 16:51:10 [INFO]   程序启动
+2026-04-08 16:51:10 [INFO] ==================================================
+2026-04-08 16:51:10 [INFO] 相机标定工具已启动
+2026-04-08 16:51:16 [INFO] 开始读取坐标文件: C:/project/input/points.txt
+2026-04-08 16:51:16 [WARNING] 第 1 行数值解析失败: could not convert string to float: '-262.322000,'
+2026-04-08 16:51:16 [WARNING] 第 2 行数值解析失败: could not convert string to float: '-262.321960,'
+2026-04-08 16:51:16 [WARNING] 第 3 行数值解析失败: could not convert string to float: '-273.956268,'
+2026-04-08 16:51:16 [WARNING] 第 4 行数值解析失败: could not convert string to float: '-237.217896,'
+2026-04-08 16:51:16 [WARNING] 第 5 行数值解析失败: could not convert string to float: '-265.005219,'
+2026-04-08 16:51:16 [WARNING] 第 6 行数值解析失败: could not convert string to float: '-272.895874,'
+2026-04-08 16:51:16 [WARNING] 第 7 行数值解析失败: could not convert string to float: '-220.516403,'
+2026-04-08 16:51:16 [WARNING] 第 8 行数值解析失败: could not convert string to float: '-230.328033,'
+2026-04-08 16:51:16 [WARNING] 第 9 行数值解析失败: could not convert string to float: '-251.358688,'
+2026-04-08 16:51:16 [WARNING] 第 10 行数值解析失败: could not convert string to float: '-260.930176,'
+2026-04-08 16:51:16 [WARNING] 第 11 行数值解析失败: could not convert string to float: '-246.969925,'
+2026-04-08 16:51:16 [WARNING] 第 12 行数值解析失败: could not convert string to float: '-246.969925,'
+2026-04-08 16:51:16 [WARNING] 第 13 行数值解析失败: could not convert string to float: '-183.438034,'
+2026-04-08 16:51:16 [WARNING] 第 14 行数值解析失败: could not convert string to float: '-187.726883,'
+2026-04-08 16:51:16 [WARNING] 第 15 行数值解析失败: could not convert string to float: '-176.681366,'
+2026-04-08 16:51:16 [WARNING] 第 16 行数值解析失败: could not convert string to float: '-225.599243,'
+2026-04-08 16:51:16 [WARNING] 第 17 行数值解析失败: could not convert string to float: '-188.587463,'
+2026-04-08 16:51:16 [WARNING] 第 18 行数值解析失败: could not convert string to float: '-177.782059,'
+2026-04-08 16:51:16 [WARNING] 第 19 行数值解析失败: could not convert string to float: '-227.486908,'
+2026-04-08 16:51:16 [ERROR] 坐标文件为空或没有有效数据
+2026-04-08 16:51:18 [INFO] 开始扫描图片文件夹: C:\project\input\images
+2026-04-08 16:51:18 [INFO] 支持的图片格式: {'.png', '.gif', '.tif', '.jpeg', '.tiff', '.jpg', '.bmp', '.webp'}
+2026-04-08 16:51:19 [INFO] 找到 19 张图片
+2026-04-08 16:51:19 [INFO]   [1] Image_20260328145051339.jpg
+2026-04-08 16:51:19 [INFO]   [2] Image_20260328145057329.jpg
+2026-04-08 16:51:19 [INFO]   [3] Image_20260328145102134.jpg
+2026-04-08 16:51:19 [INFO]   [4] Image_20260328145106808.jpg
+2026-04-08 16:51:19 [INFO]   [5] Image_20260328145111289.jpg
+2026-04-08 16:51:19 [INFO]   ... 还有 14 张图片
+2026-04-08 16:51:19 [INFO] 已加载 19 张图片
+2026-04-08 16:51:25 [INFO] 开始读取坐标文件: C:/project/input/points.txt
+2026-04-08 16:51:25 [WARNING] 第 1 行数值解析失败: could not convert string to float: '-262.322000,'
+2026-04-08 16:51:25 [WARNING] 第 2 行数值解析失败: could not convert string to float: '-262.321960,'
+2026-04-08 16:51:25 [WARNING] 第 3 行数值解析失败: could not convert string to float: '-273.956268,'
+2026-04-08 16:51:25 [WARNING] 第 4 行数值解析失败: could not convert string to float: '-237.217896,'
+2026-04-08 16:51:25 [WARNING] 第 5 行数值解析失败: could not convert string to float: '-265.005219,'
+2026-04-08 16:51:25 [WARNING] 第 6 行数值解析失败: could not convert string to float: '-272.895874,'
+2026-04-08 16:51:25 [WARNING] 第 7 行数值解析失败: could not convert string to float: '-220.516403,'
+2026-04-08 16:51:25 [WARNING] 第 8 行数值解析失败: could not convert string to float: '-230.328033,'
+2026-04-08 16:51:25 [WARNING] 第 9 行数值解析失败: could not convert string to float: '-251.358688,'
+2026-04-08 16:51:25 [WARNING] 第 10 行数值解析失败: could not convert string to float: '-260.930176,'
+2026-04-08 16:51:25 [WARNING] 第 11 行数值解析失败: could not convert string to float: '-246.969925,'
+2026-04-08 16:51:25 [WARNING] 第 12 行数值解析失败: could not convert string to float: '-246.969925,'
+2026-04-08 16:51:25 [WARNING] 第 13 行数值解析失败: could not convert string to float: '-183.438034,'
+2026-04-08 16:51:25 [WARNING] 第 14 行数值解析失败: could not convert string to float: '-187.726883,'
+2026-04-08 16:51:25 [WARNING] 第 15 行数值解析失败: could not convert string to float: '-176.681366,'
+2026-04-08 16:51:25 [WARNING] 第 16 行数值解析失败: could not convert string to float: '-225.599243,'
+2026-04-08 16:51:25 [WARNING] 第 17 行数值解析失败: could not convert string to float: '-188.587463,'
+2026-04-08 16:51:25 [WARNING] 第 18 行数值解析失败: could not convert string to float: '-177.782059,'
+2026-04-08 16:51:25 [WARNING] 第 19 行数值解析失败: could not convert string to float: '-227.486908,'
+2026-04-08 16:51:25 [ERROR] 坐标文件为空或没有有效数据
