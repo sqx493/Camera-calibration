@@ -32,14 +32,14 @@ class FileHandler:
     
     def get_image_files(self, folder_path: str, extensions: List[str] = None) -> List[str]:
         """
-        获取文件夹中的所有图片文件，按修改时间排序
+        获取文件夹中的图片文件，只读取p加序号命名的图片，按编号排序
         
         Args:
             folder_path: 图片文件夹路径
             extensions: 指定的图片格式列表，None则使用所有支持的格式
             
         Returns:
-            按修改时间排序的图片文件路径列表
+            按图片编号排序的图片文件路径列表
         """
         self._log(f"开始扫描图片文件夹: {folder_path}")
         
@@ -56,20 +56,23 @@ class FileHandler:
         
         self._log(f"支持的图片格式: {extensions}")
         
-        # 收集所有图片文件
+        # 收集符合 p+序号 命名的图片文件
         image_files = []
+        pattern = re.compile(r'^p(\d+)', re.IGNORECASE)
         for filename in os.listdir(folder_path):
             file_path = os.path.join(folder_path, filename)
             if os.path.isfile(file_path):
                 ext = os.path.splitext(filename)[1].lower()
+                name_without_ext = os.path.splitext(filename)[0]
                 if ext in extensions:
-                    try:
-                        mtime = os.path.getmtime(file_path)
-                        image_files.append((file_path, mtime))
-                    except Exception as e:
-                        self._log(f"获取文件修改时间失败 {file_path}: {e}", 'warning')
+                    match = pattern.match(name_without_ext)
+                    if match:
+                        index = int(match.group(1))
+                        image_files.append((file_path, index))
+                    else:
+                        self._log(f"跳过不符合命名规则的文件: {filename}", 'debug')
         
-        # 按修改时间从早到晚排序
+        # 按图片编号从小到大排序
         image_files.sort(key=lambda x: x[1])
         sorted_files = [f[0] for f in image_files]
         
